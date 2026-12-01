@@ -2,7 +2,7 @@
 
 Map your work with your AI, then find, add and use AI skills checked by Trilly.
 
-This plugin connects Grok Build to Trilly's hosted MCP server at `https://trilly.io/api/mcp`. It has no code of its own: just the server's address (`mcp.json`), the plugin's details (`.cursor-plugin/plugin.json`) and a logo.
+This plugin connects Grok Build to Trilly's hosted MCP server at `https://trilly.io/api/mcp`. It has no code of its own: just the server's address (`.mcp.json`, and `mcp.json` for Cursor), the plugin's details (`.grok-plugin/plugin.json`, and `.cursor-plugin/plugin.json` for Cursor) and a logo.
 
 ## What it does
 

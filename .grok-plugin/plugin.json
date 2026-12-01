@@ -1,0 +1,14 @@
+{
+  "name": "trilly",
+  "description": "Map your work, then find, add and use AI skills checked by Trilly. Connects Trilly's hosted MCP server; sign in with a free Trilly account.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Trilly AI",
+    "email": "support@trilly.io"
+  },
+  "homepage": "https://trilly.io/help/linking-your-ai",
+  "repository": "https://github.com/trilly-io/trilly-plugin",
+  "license": "MIT",
+  "keywords": ["trilly", "skills", "work-map", "productivity", "small-business", "mcp"],
+  "logo": "assets/logo.png"
+}

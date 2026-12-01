@@ -7,7 +7,7 @@
     "email": "support@trilly.io"
   },
   "homepage": "https://trilly.io/help/linking-your-ai",
-  "repository": "https://github.com/TrillyIO/trilly-plugin",
+  "repository": "https://github.com/trilly-io/trilly-plugin",
   "license": "MIT",
   "keywords": ["trilly", "skills", "work-map", "productivity", "small-business", "mcp"],
   "logo": "assets/logo.png"
